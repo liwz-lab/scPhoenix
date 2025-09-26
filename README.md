@@ -5,7 +5,7 @@
 It's prefered to create a new environment for scButterfly
 
 ```
-conda create -n scPhoenix python==3.9
+conda create -n scPhoenix python=3.9
 conda activate scPhoenix
 ```
 
