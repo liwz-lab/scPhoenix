@@ -17,7 +17,7 @@ pip install -r requirements.txt
 
 ## Quick Start
 
-You can directly modify the default config in main.py and run the program.
+You can directly modify the default config in `main.py` and run the program.
 
 ```
 python main.py
